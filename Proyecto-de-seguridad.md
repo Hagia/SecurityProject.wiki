@@ -5,8 +5,8 @@ Este proyecto tiene como objetivo aprender más sobre el envío de información 
 El proyecto final esta conformado por dos proyectos; Proyecto Server y Proyecto Client.
 El proyecto Cliente es bastante sencillo, consta de un cliente que se conecta a un socket con su respectivo puerto y host, y cuyas peticiones serán atendidas por un servido corriendo en el puerto y host especificados.
 La comunicación entre servidor y cliente se orquesta mediante un mensaje conformado así:
-1. Cabecera del mensaje: contiene el tipo de petición que debe atender el servidor o la respuesta dada por este al cliente, en caso de que sea necesaria.
-2. Cuerpo del mensaje: contiene la información relevante que deben tener las solicitudes del cliente o la especificación de la respuesta del servidor respecto de una solicitud.
+1. **Cabecera del mensaje:** contiene el tipo de petición que debe atender el servidor o la respuesta dada por este al cliente, en caso de que sea necesaria.
+2. **Cuerpo del mensaje:** contiene la información relevante que deben tener las solicitudes del cliente o la especificación de la respuesta del servidor respecto de una solicitud.
 Para estructurar el mensaje, la cabecera se separa del cuerpo por dos saltos de línea.
 
 El servidor le da manejo a las peticiones de la siguiente manera:
