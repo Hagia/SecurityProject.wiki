@@ -8,7 +8,7 @@ El proyecto Servidor aparte de escuchar las peticiones, le da manejo a estas pet
 * Cuando el cliente se conecta al servidor, este ultimo procesa una clave publica y una privada (RSA), y responde al cliente con la clave publica.
 * Cuando el cliente tiene la clave, este tiene la libertad de enviarle al servidor un archivo.
 * Cuando el cliente este enviando un archivo, este lo inscripta con la llave publica y lo envía por el Buffered del Sokect al servidor; con su respectiva cabecera para verificar que tipo de petición es, y con su respectivo hash (sh1) para validar la correctitud los bytes.
-A continuación se muestra un diagrama de secuencia que detalla lo anterior explicado.
+A continuación se muestra un diagrama de secuencia que detalla lo anteriormente explicado.
 ## Diagrama de sequencia 
 ![](https://drive.google.com/uc?export=view&id=1ps2pwMAoYf9zSeKyS0IQn2AvjC1cZ5Gk)
 # Dificultades
